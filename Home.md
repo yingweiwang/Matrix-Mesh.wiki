@@ -1,6 +1,5 @@
 # Matrix-Mesh Documentation
 
-
 ## [[Matrix-Mesh Introduction|Introduction]]
 
 * ### [[Architecture|Architecture]]
@@ -15,3 +14,4 @@
 
 ## [[Matrix-Mesh Project|Matrix Mesh Project Overview]]
 
+## [[Matrix-Mesh Protocol|Matrix Mesh Project Protocol]]
