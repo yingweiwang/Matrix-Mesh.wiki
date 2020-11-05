@@ -10,7 +10,7 @@ Level 3: The Internet is not available, but Local Area Network (LAN) connections
 
 Level 4: The Internet and LAN connections are not available, but battery-operated mobile devices are still able to provide Personal Area Network (PAN) connections, such as Bluetooth, or Near-Field Communication (NFC) connections.
 
-The goals of Matrix-Mesh is that following：
+The goals of Matrix-Mesh is the following：
 
 In Level 1, Matrix-Mesh works in the client-server mode.
 
