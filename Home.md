@@ -1,3 +1,5 @@
+[[Architecture|Architecture]]
+
 Matrix-Mesh is an open instant messaging protocol. It is designed to be able to provide some vital communication ability in a disastrous environment.
 
 In a disastrous environment, network connections may be unavailable or limited. Network connections can be described as in the following different levels:
