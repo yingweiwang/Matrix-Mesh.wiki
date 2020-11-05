@@ -12,6 +12,6 @@
 
 ## [[A Typical Scenario|A Typical Scenario]]
 
-## [[Matrix-Mesh Project|Matrix Mesh Project Overview]]
+## [[Matrix-Mesh Project|Matrix-Mesh Project Overview]]
 
-## [[Matrix-Mesh Protocol|Matrix Mesh Project Protocol]]
+## [[Matrix-Mesh Protocol|Matrix-Mesh Protocol]]
