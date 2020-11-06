@@ -10,7 +10,7 @@
 
 * ### [[Auxiliary Data Links|Auxiliary Data Links]]
 
-## [[A Typical Scenario|A Typical Scenario]]
+* ### [[A Typical Scenario|A Typical Scenario]]
 
 ## [[Matrix-Mesh Project|Matrix-Mesh Project Overview]]
 
